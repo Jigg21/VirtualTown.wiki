@@ -1,0 +1,16 @@
+These are the context dictionary keys and values grouped by relevant town function
+[Towndata]
+	Time = time in readable format
+	VillagerList = villagers array
+	gold = treasury gold count
+	food = stockpile food count
+	BuildingString = display string for buildings
+	crops = farm crop array
+	mine = mine building object
+	taskList = get task lists for the whole town
+	farm = farm building object
+
+[VillagerData]
+	villager = villager object
+	town = town object
+	board = bulletin board object
