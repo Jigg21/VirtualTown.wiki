@@ -14,7 +14,7 @@
 ## Base functions
 * Building.activate(Villager) : building function when a villager activates it
 * Building.timeUpdate() : building functions that activate every tick
-* Building.dailyUpdate(TownData) : building functions that activate once a day
+* Building.dailyUpdate([TownData](https://github.com/Jigg21/VirtualTown/wiki/Context-dictionary)) : building functions that activate once a day
 
 
 
