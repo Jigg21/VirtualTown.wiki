@@ -7,7 +7,6 @@
 * Building.Town : [Town] the town the building is in
 * Building.bClass : [buildingClass] enum that describes a building
 
-***
 ## Instance Functions
 * Building.addOccupant(Villager) : add a villager to the building
 * Building.removeOccupant(Villager) : remove an occupant from the building
