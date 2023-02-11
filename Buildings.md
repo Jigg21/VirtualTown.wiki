@@ -1,0 +1,25 @@
+# Building (base class)
+## Instance Variables
+* Building.Occupants : [list] villagers in the building currently
+* Building.IsPrivate : [bool] if the building is private (currently unused)
+* Building.buildingNumber : [int] index of the building in the towns
+* Building.buildingName : [String] the building's name
+* Building.Town : [Town] the town the building is in
+* Building.bClass : [buildingClass] enum that describes a building
+
+***
+## Instance Functions
+* Building.addOccupant(Villager) : add a villager to the building
+* Building.removeOccupant(Villager) : remove an occupant from the building
+* Building.getOccupants() : returns a copy of the occupants list
+
+Base functions
+* Building.activate(Villager) : base function for buildings when a villager activates it
+* Building.timeUpdate() : base function for building functions that activate every tick
+* Building.dailyUpdate(TownData) : base function for building functions that activate once a day
+
+
+
+
+ 
+ 
