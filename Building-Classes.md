@@ -1,0 +1,9 @@
+CONST.buildingClass.
+* TOWNHALL
+* RESTAURANT
+* MINE
+* TAVERN
+* MISC
+* FARM
+* TRADE
+* GAMEHALL
