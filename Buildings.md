@@ -12,9 +12,9 @@
 * Building.removeOccupant(Villager) : remove an occupant from the building
 * Building.getOccupants() : returns a copy of the occupants list
 ## Base functions
-* Building.activate(Villager) : base function for buildings when a villager activates it
-* Building.timeUpdate() : base function for building functions that activate every tick
-* Building.dailyUpdate(TownData) : base function for building functions that activate once a day
+* Building.activate(Villager) : building function when a villager activates it
+* Building.timeUpdate() : building functions that activate every tick
+* Building.dailyUpdate(TownData) : building functions that activate once a day
 
 
 
