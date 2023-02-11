@@ -1,1 +1,1 @@
-Welcome to the Oceania wiki!
+Welcome to the [NAME] wiki!
