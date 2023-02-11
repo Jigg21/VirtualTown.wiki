@@ -1,6 +1,5 @@
-CONST defines the simulation's constants, usually Enums
-
-## buildingClass
+CONST defines the simulation's constants
+## buildingClass [enum]
 * TOWNHALL
 * RESTAURANT
 * MINE
