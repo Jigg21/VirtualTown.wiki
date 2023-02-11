@@ -9,4 +9,5 @@ Sometimes referred to as a town
 
 
 ## Instance functions
-*FindBuilding(targetClass) : find a building with the given [buildingClass](https://github.com/Jigg21/VirtualTown/wiki/CONST#buildingclass-enum)
+* FindBuilding(targetClass) : find a building with the given [buildingClass](https://github.com/Jigg21/VirtualTown/wiki/CONST#buildingclass-enum)
+* getSimState() : get the current state of the ship, returns a [context Dictionary](https://github.com/Jigg21/VirtualTown/wiki/Context-dictionary)
