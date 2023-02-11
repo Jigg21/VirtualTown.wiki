@@ -5,7 +5,7 @@
 * Building.buildingNumber : [int] index of the building in the towns
 * Building.buildingName : [String] the building's name
 * Building.Town : [Town] the town the building is in
-* Building.bClass : [buildingClass] enum that describes a building
+* Building.bClass : [[buildingClass](https://github.com/Jigg21/VirtualTown/wiki/CONST#buildingclass)] enum that describes a building
 
 ## Instance Functions
 * Building.addOccupant(Villager) : add a villager to the building
