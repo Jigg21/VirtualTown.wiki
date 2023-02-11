@@ -1,6 +1,6 @@
 These are the context dictionary keys and a description of their values grouped by relevant town function.
 
-[Towndata]
+## Towndata
 * Time = time in readable format
 * VillagerList = villagers array
 * gold = treasury gold count
@@ -11,7 +11,7 @@ These are the context dictionary keys and a description of their values grouped 
 * taskList = get task lists for the whole town
 * farm = farm building object
 
-[VillagerData]
+## VillagerData
 * villager = villager object
 * town = town object
 * board = bulletin board object
